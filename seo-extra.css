@@ -1,0 +1,39 @@
+/* Additive styles for the new guide and service pages.
+   Only new class names live here, nothing in style.css is overridden. */
+.article-body a,
+.svc-body a,
+.sitemap-list a { color: var(--amber-500); text-decoration: underline; text-underline-offset: 3px; }
+.article-body a:hover,
+.svc-body a:hover,
+.sitemap-list a:hover { color: var(--amber-400); }
+.article-body p { color: rgba(255, 255, 255, 0.78); font-size: 1.02rem; line-height: 1.75; margin-bottom: 16px; }
+.article-body ol { color: rgba(255, 255, 255, 0.78); margin-bottom: 16px; padding-left: 22px; }
+.article-body li strong, .article-body p strong { color: #fff; }
+.article-hero-img { display: block; width: 100%; max-width: 74ch; height: auto; margin: 0 auto 28px; border-radius: 14px; }
+.article-toc { max-width: 74ch; margin: 0 auto 28px; padding: 18px 22px; border-radius: 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); }
+.article-toc p { margin: 0 0 8px; font-weight: 700; color: #fff; }
+.article-toc ol { margin: 0; padding-left: 20px; }
+.article-toc li { margin-bottom: 4px; color: rgba(255, 255, 255, 0.78); }
+.article-note { margin: 22px 0; padding: 16px 20px; border-left: 3px solid var(--amber-500); background: rgba(255, 140, 0, 0.07); border-radius: 0 10px 10px 0; }
+.article-note p { margin: 0; }
+.table-wrap { overflow-x: auto; margin: 20px 0; }
+.price-table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 0.96rem; }
+.price-table th, .price-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); color: rgba(255, 255, 255, 0.8); vertical-align: top; }
+.price-table th { color: #fff; font-weight: 700; background: rgba(255, 255, 255, 0.05); }
+.breadcrumb-nav { max-width: 74ch; margin: 0 auto 10px; font-size: 0.88rem; color: rgba(255, 255, 255, 0.55); text-align: center; }
+.breadcrumb-nav a { color: rgba(255, 255, 255, 0.7); text-decoration: none; }
+.breadcrumb-nav a:hover { color: var(--amber-500); }
+.author-box { max-width: 74ch; margin: 40px auto 0; padding: 20px 22px; border-radius: 14px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); }
+.author-box p { margin: 0 0 6px; color: rgba(255, 255, 255, 0.78); }
+.author-box p:last-child { margin-bottom: 0; }
+.svc-body { max-width: 78ch; margin: 0 auto; }
+.svc-body h2 { color: #fff; font-weight: 700; font-size: 1.5rem; margin: 40px 0 14px; }
+.svc-body h3 { color: #fff; font-weight: 700; font-size: 1.15rem; margin: 24px 0 8px; }
+.svc-body p, .svc-body li { color: rgba(255, 255, 255, 0.78); font-size: 1.02rem; line-height: 1.75; }
+.svc-body ul { padding-left: 20px; margin-bottom: 16px; }
+.svc-stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 8px; }
+.svc-stat { padding: 8px 14px; border-radius: 999px; background: rgba(255, 140, 0, 0.12); color: #fff; font-weight: 700; font-size: 0.9rem; }
+.sitemap-list { max-width: 78ch; margin: 0 auto; }
+.sitemap-list h2 { color: #fff; font-size: 1.3rem; font-weight: 700; margin: 32px 0 10px; }
+.sitemap-list ul { padding-left: 20px; }
+.sitemap-list li { margin-bottom: 8px; color: rgba(255, 255, 255, 0.78); }
